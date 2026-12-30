@@ -41,7 +41,9 @@ plugins:
 In the global chain the pre-dispatch value is the tool's `arguments` object and
 the post-dispatch value is the serialised tool result — `content`, optional
 `structuredContent`, `isError` — so a `phase: result` pointer starts at
-`/structuredContent`.
+`/structuredContent`. Where a text block of `content` is a JSON copy of
+`structuredContent`, the gateway gives it the converted value too. Other text
+stays as it is.
 
 | Field | Type | Default | Description |
 |---|---|---|---|
